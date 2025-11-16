@@ -8,10 +8,10 @@ async function testConnection() {
       password: "root",
       database: "notes_app",
     });
-    console.log("✅ Databas-anslutning OK!");
+    console.log("Database connection OK!");
     await connection.end();
   } catch (error) {
-    console.error("❌ Databas-anslutning MISSLYCKADES:", error.message);
+    console.error("Database connection failed:", error.message);
   }
 }
 
